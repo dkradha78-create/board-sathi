@@ -1,0 +1,7 @@
+{
+  "name": "BoardSaathi",
+  "description": "Your ultimate CBSE Class 10 study companion with AI analysis, XP-based learning, and smart targets.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
